@@ -1,0 +1,796 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+
+}
+
+#main {
+    height: 100%;
+    width: 100%;
+    background-color: #dadada;
+    display: flex;
+}
+
+#main #left {
+
+    height: 100%;
+    width: 20%;
+    background-color: black;
+    position: relative;
+
+}
+
+#main #right {
+    height: 100%;
+    width: 80%;
+    background-color: rgb(31, 27, 27);
+    display: flex;
+
+}
+
+#greeting {
+    height: 7%;
+    width: 30%;
+    position: absolute;
+    background-color: rgb(31, 27, 27);
+    top: 12%;
+
+}
+
+#greeting h4 {
+    color: white;
+    position: absolute;
+    top: 0%;
+    left: 6%;
+    font-size: 27px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+nav {
+    height: 6%;
+    width: 80%;
+    top: 3%;
+    background-color: rgb(31, 27, 27);
+    position: absolute;
+}
+
+#button {
+    height: 100%;
+    width: 8%;
+    left: 1%;
+    position: absolute;
+    background-color: rgb(31, 27, 27);
+}
+
+#button i {
+    font-weight: 10;
+    font-size: 30px;
+    color: white;
+}
+
+#upgrade {
+    height: 100%;
+    width: 10%;
+    left: 40%;
+
+    background-color: rgb(31, 27, 27);
+    position: absolute;
+    font-weight: 10;
+    border: 1px solid white;
+    border-radius: 40px;
+}
+
+#upgrade h4 {
+    color: white;
+    position: absolute;
+    left: 16%;
+    top: 12%;
+    
+    font-weight: 250;
+}
+
+#upgrade :hover {
+    cursor: pointer;
+}
+#topic{
+    height: 5%;
+    width: 80%;
+    position: absolute;
+    background-color:rgb(31, 27, 27);
+    top: 43%;
+}
+#topic h2{
+    color: white;
+    left: 3%;
+    position: absolute;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+                          
+#topic h6{
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    left: 88%;
+    top: 50%;
+    position: absolute;
+}
+ 
+#profile {
+    height: 100%;
+    width: 20%;
+    position: absolute;
+
+    background-color: rgb(31, 27, 27)gvb;
+    left: 52%;
+    border: 1px solid white;
+    border-radius: 50px;
+
+}
+
+#profile i {
+    color: white;
+    font-size: 25px;
+
+}
+
+#profile:hover {
+    cursor: pointer;
+}
+
+#profile h4 {
+    color: white;
+    left: 20%;
+    top: 10%;
+    font-weight: 100;
+    position: absolute;
+}
+
+#c1 {
+    height: 10%;
+    width: 35%;
+    position: absolute;
+    background-color: rgba(34, 33, 33, 0.593);
+    top: 22%;
+    left: 22%;
+}
+
+#p1 {
+    height: 100%;
+    width: 15%;
+    position: absolute;
+    background-image: url(https://superstarsbio.com/wp-content/uploads/2019/02/53685247.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+#c1 h2 {
+    color: white;
+    font-size: 20px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+
+    position: absolute;
+    left: 17%;
+    top: 25%;
+}
+
+#c2 {
+    height: 10%;
+    width: 35%;
+    position: absolute;
+    background-color: rgba(34, 33, 33, 0.593);
+
+    top: 22%;
+    left: 60%;
+}
+
+#c2 h2 {
+    color: white;
+    font-size: 20px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+
+    position: absolute;
+    left: 17%;
+    top: 25%;
+}
+
+#p2 {
+    height: 100%;
+    width: 15%;
+    position: absolute;
+    background-position: center;
+    background-size: cover;
+    background-image: url(https://i1.sndcdn.com/artworks-y6qitUuZoS6y8LQo-5s2pPA-t500x500.jpg);
+}
+
+#c3 {
+    height: 10%;
+    width: 35%;
+    position: absolute;
+    background-color: rgba(34, 33, 33, 0.593);
+    top: 34%;
+    left: 22%;
+}
+
+#c3 h2 {
+    color: white;
+    font: 20px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+    position: absolute;
+    left: 17%;
+    top: 25%;
+}
+
+#p3 {
+    height: 100%;
+    width: 15%;
+    position: absolute;
+    background-image: url(https://starwikibio.com/wp-content/uploads/2020/12/dino-james-image.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+#c4 {
+    height: 10%;
+    width: 35%;
+    position: absolute;
+    background-color: rgba(34, 33, 33, 0.593);
+    top: 34%;
+    left: 60%;
+}
+
+#c4 h2 {
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 20px;
+
+    position: absolute;
+    left: 17%;
+    top: 25%;
+}
+
+#p4 {
+    height: 100%;
+    width: 15%;
+    position: absolute;
+    background-position: center;
+    background-size: cover;
+    background-image: url(https://i.scdn.co/image/ab6761610000e5ebb09a31f853166e721d4d46b2);
+}
+
+#main #bottom {
+    height: 15%;
+    width: 100%;
+    background-color: rgb(45, 40, 40);
+    top: 85%;
+    position: absolute;
+
+    display: flex;
+}
+
+#left #lefticon {
+    height: 50%;
+    width: 100%;
+    background-color: black;
+    position: absolute;
+    border-bottom: 1px solid rgb(246, 237, 237);
+    border-width: 2px;
+    border-radius: 3px;
+}
+
+#lefticon #s0 {
+    height: 10%;
+    width: 100%;
+
+    position: absolute;
+    background-color: black;
+}
+
+#s0 i {
+    color: #999;
+    font-size: 28px;
+    padding: 8px;
+    font-weight: 50;
+}
+
+#s0 h4 {
+    color: #999;
+    position: absolute;
+    z-index: 999;
+    left: 20%;
+}
+
+#lefticon #s1 {
+    height: 15%;
+    width: 100%;
+    position: absolute;
+    top: 10%;
+    background-color: black;
+}
+
+#s1 i {
+    color: #999;
+    font-size: 28px;
+    padding: 7px;
+    font-weight: 50;
+}
+
+#s1 h4 {
+    color: #999;
+    position: absolute;
+    z-index: 999;
+    top: 20%;
+    left: 20%;
+}
+
+#lefticon #s2 {
+    height: 15%;
+    width: 100%;
+    top: 25%;
+    position: absolute;
+    background-color: black;
+}
+
+#s2 i {
+    color: #999;
+    font-size: 28px;
+    padding: 7px;
+    font-weight: 50;
+}
+
+#s2 h4 {
+    color: #999;
+    position: absolute;
+    z-index: 999;
+    left: 20%;
+    top: 20%;
+}
+
+#lefticon #s3 {
+    height: 15%;
+    width: 100%;
+    position: absolute;
+    top: 40%;
+    background-color: black;
+}
+
+#s3 i {
+    color: #999;
+    font-size: 28px;
+    padding: 7px;
+    font-weight: 50;
+}
+
+#s3 h4 {
+    color: #999;
+    position: absolute;
+    z-index: 999;
+    left: 20%;
+    top: 20%;
+}
+
+#lefticon #s4 {
+    height: 15%;
+    width: 100%;
+    position: absolute;
+    top: 68%;
+    background-color: black;
+
+}
+
+#s4 i {
+    color: #999;
+    font-size: 28px;
+    padding: 7px;
+    font-weight: 50;
+}
+
+#s4 h4 {
+    color: #999;
+    position: absolute;
+    z-index: 999;
+    left: 20%;
+    top: 20%;
+}
+#album1{
+    height: 40%;
+    width: 16%;
+    left: 22%;
+    top: 50%;
+    border-radius: 8px;
+    position: absolute;
+    background-color: rgba(34, 33, 33, 0.593);
+}#album2{
+    height: 40%;
+    width: 16%;
+    top: 50%;
+    left: 41%;
+    border-radius: 8px;
+    position: absolute;
+    background-color:rgba(34, 33, 33, 0.593);
+}#album3{
+    height: 40%;
+    width: 16%;
+    top: 50%;
+    border-radius: 8px;
+    left: 59%;
+    position: absolute;
+    background-color:rgba(34, 33, 33, 0.593);
+}#album4{
+    height: 40%;
+    width: 16%;
+    left: 77%;
+    top: 50%;
+    border-radius: 8px;
+    position: absolute;
+    background-color: rgba(34, 33, 33, 0.593);
+}
+#album1 #sing1{
+    height: 55%;
+    width: 80%;
+    left: 10%;
+    top: 5%;
+    border-bottom: 7px solid red;
+    position: absolute;
+    background-image: url(https://i.scdn.co/image/ab6761610000e5eb1a9d9cfc59b01338c0786953);
+    background-position: center;
+    background-size: cover;
+    
+    border-radius: 3px;
+}#album2 #sing2{
+    height: 55%;
+    width: 80%;
+    left: 10%;
+    top: 5%;
+    border-bottom: 7px solid yellow;
+    position: absolute;
+    background-image: url(https://www.koimoi.com/wp-content/new-galleries/2021/05/mohit-chauhan-blasts-the-remix-trend-in-bollywood-001.jpg);
+
+    background-position: center;
+    background-size: cover;
+    border-radius: 3px;
+}#album3 #sing3{
+    height: 55%;
+    width: 80%;
+    left: 10%;
+    border-bottom: 7px solid palevioletred;
+    top: 5%;
+    position: absolute;
+    background-position: center;
+    background-size: cover;
+    background-image: url(https://filmfare.wwmindia.com/content/2020/jun/pakistani-singer-atif-aslam-11593060958.jpg);
+
+    
+    border-radius: 3px;
+}#album4 #sing4{
+    height: 55%;
+    width: 80%;
+    left: 10%;
+    top: 5%;
+    border-bottom: 7px solid orangered;
+    background-position: top;
+    background-size: cover;
+    position: absolute;
+    background-image: url(https://i.pinimg.com/736x/68/92/83/689283e9b298592b80a83b19975b1172.jpg);
+    
+    border-radius: 3px;
+}
+#lefticon #s5 {
+    height: 15%;
+    width: 100%;
+    position: absolute;
+    top: 83%;
+    background-color: black;
+}
+
+#s5 i {
+    color: #999;
+    font-size: 28px;
+    padding: 7px;
+    font-weight: 50;
+}
+
+#s5 h4 {
+    color: #999;
+    position: absolute;
+    z-index: 999;
+    left: 20%;
+    top: 20%;
+}
+
+#lefticon:hover {
+    cursor: pointer;
+}
+
+#bottom #leftbottom {
+    width: 18%;
+    height: 100%;
+    position: absolute;
+    background-color: rgb(45, 40, 40);
+}
+
+#leftbottom h3 {
+    position: absolute;
+    color: white;
+    left: 5%;
+    top: 18%;
+    font-size: 17px;
+    font-weight: 300;
+
+}
+
+#leftbottom h3:hover {
+    border-bottom: 1px solid white;
+    cursor: pointer;
+}
+
+#leftbottom #like {
+    height: 70%;
+    top: 30%;
+    width: 15%;
+    position: absolute;
+    background-color: rgb(45, 40, 40);
+    left: 85%;
+}
+
+#leftbottom #like i:hover {
+    color: rgb(99, 252, 99);
+}
+
+#leftbottom #like i {
+    color: white;
+    font-size: 20px;
+    align-items: center;
+
+}
+
+#leftbottom h6 {
+    position: absolute;
+    color: white;
+    top: 50%;
+    left: 5%;
+    font-size: 12px;
+    font-weight: 300;
+
+}
+
+#bottom #midbottom {
+    height: 100%;
+    width: 35%;
+    background-color: rgb(45, 40, 40);
+    position: absolute;
+    display: flex;
+    left: 35%;
+}
+
+#midbottom #midhalf {
+    height: 45%;
+    width: 100%;
+
+    position: absolute;
+    background-color: rgb(45, 40, 40);
+    top: 55%;
+}
+
+#midhalf #timer {
+    width: 80%;
+    height: 2%;
+    top: 20%;
+    left: 8%;
+    background-color: white;
+    position: absolute;
+    border: 2px solid white;
+    border-radius: 5px;
+}
+
+
+#bottom #rightbottom {
+
+    height: 77%;
+    width: 25%;
+    top: 23%;
+    background-color:rgb(45, 40, 40);
+    position: absolute;
+    left: 75%;
+
+}
+#right i{
+    color: white;
+}
+
+#bottom #rightbottom i:hover {
+    color: white;
+    cursor: pointer;
+}
+
+#midbottom #midup {
+    height: 50%;
+    width: 60%;
+    position: absolute;
+    background-color: rgb(45, 40, 40);
+    left: 25%;
+    top: 7%;
+}
+
+#midbottom #midup i:hover {
+    color: white;
+}
+
+#midbottom #midup i {
+    color: #999;
+
+    font-size: 30px;
+    font-weight: 100;
+    align-items: center;
+
+}
+
+#rightbottom i {
+
+    color: #888;
+    width: 5%;
+    font-size: 20px;
+    font-weight: 100;
+    align-items: center;
+
+}
+
+#songimage {
+    width: 100%;
+    height: 35%;
+    position: absolute;
+    background-image: url(https://a10.gaanacdn.com/gn_img/albums/w4MKPgOboj/MKPg1PX4bo/size_l.jpg);
+    top: 50%;
+    background-position: center;
+    background-size: cover;
+}
+
+#vol {
+    height: 3%;
+    width: 40%;
+    position: absolute;
+    background-color: #888;
+    left: 38%;
+    top: 13%;
+}
+
+#bottom #rightbottom #vol:hover {
+
+    cursor: pointer;
+}
+
+#left #s1 i:hover {
+    color: white;
+}
+
+#left #s2 i:hover {
+    color: white;
+}
+
+#left #s3 i:hover {
+    color: white;
+}
+
+#left #s4 i:hover {
+    color: white;
+}
+
+#left #s5 i:hover {
+    color: white;
+}
+
+#left #s0 i:hover {
+    color: white;
+}
+
+#lefticon #s1 h4:hover {
+    color: white;
+}
+
+#lefticon #s2 h4:hover {
+    color: white;
+}
+
+#lefticon #s3 h4:hover {
+    color: white;
+}
+
+#lefticon #s4 h4:hover {
+    color: white;
+}
+
+#lefticon #s5 h4:hover {
+    color: white;
+}
+
+#c1:hover {
+
+    cursor: pointer;
+}
+
+#c2:hover {
+
+    cursor: pointer;
+}
+
+#c3:hover {
+
+    cursor: pointer;
+}
+
+#c4:hover {
+
+    cursor: pointer;
+}
+#album1 h4{
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+     top: 60%;
+     left: 9%;
+     position: absolute;
+}
+#album2 h4{
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+     top: 60%;
+     left: 9%;
+     position: absolute;
+}
+#album3 h4{
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+     top: 60%;
+     left: 9%;
+     position: absolute;
+}
+#album4 h4{
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+     top: 60%;
+     left: 9%;
+     position: absolute;
+}
+#main #album1:hover{
+    
+    background-color:rgba(54, 54, 54, 0.593);
+}
+#main #album2:hover{
+    
+    background-color:rgba(54, 54, 54, 0.593);
+}
+#main #album3:hover{
+    
+    background-color:rgba(54, 54, 54, 0.593);
+}
+#main #album4:hover{
+    
+    background-color:rgba(54, 54, 54, 0.593);
+}
+#main #c1:hover{
+    background-color: rgba(54, 54, 54, 0.593);
+}
+#main #c2:hover{
+    background-color: rgba(54, 54, 54, 0.593);
+}
+#main #c3:hover{
+    background-color: rgba(54, 54, 54, 0.593);
+}
+#main #c4:hover{
+    background-color: rgba(54, 54, 54, 0.593);
+}
+#main #profile:hover{
+    background-color:rgba(54, 54, 54, 0.593);
+}
+#main #upgrade:hover{
+    background-color: rgba(54, 54, 54, 0.593);
+    
+}
